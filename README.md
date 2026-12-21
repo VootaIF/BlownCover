@@ -59,3 +59,4 @@ Then open http://localhost:8000/.
 - `js/net.js` – what gets sent between players and how it is applied
 - `js/main.js` – HUD, input, rounds, the frame loop
 - `vendor/` – three.js r128 and PeerJS 1.5.4, both MIT licensed (licences alongside)
+- `AGENTS.md` – how it works, how to deploy, and known weak spots, for anyone picking the project up
